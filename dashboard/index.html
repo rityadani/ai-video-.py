@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Neuro-Dash | Advanced Command Center</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <span>NEURO<b>AI</b></span>
+            </div>
+            <nav>
+                <ul>
+                    <li class="active"><i class="fas fa-th-large"></i> Dashboard</li>
+                    <li><i class="fas fa-video"></i> Video Studio</li>
+                    <li><i class="fas fa-brain"></i> Neural Logic</li>
+                    <li><i class="fas fa-images"></i> Asset Library</li>
+                    <li><i class="fas fa-cog"></i> Settings</li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-card">
+                    <img src="https://ui-avatars.com/api/?name=AI+User&background=6366f1&color=fff" alt="User">
+                    <div class="user-info">
+                        <p class="name">Ritesh AI</p>
+                        <p class="status">System Online</p>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <header>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Search neural patterns...">
+                </div>
+                <div class="header-actions">
+                    <div class="status-badge"><span class="pulse"></span> Core Active</div>
+                    <button class="btn-primary">Generate New <i class="fas fa-plus"></i></button>
+                </div>
+            </header>
+
+            <div class="content-grid">
+                <!-- Top Stats -->
+                <div class="card glass stat-card">
+                    <h3>Neural Throughput</h3>
+                    <div class="stat-value">98.4<span>GB/s</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 85%;"></div></div>
+                </div>
+                <div class="card glass stat-card">
+                    <h3>Active Sequences</h3>
+                    <div class="stat-value">1,204</div>
+                    <p class="stat-trend positive">+12% vs last hour</p>
+                </div>
+                <div class="card glass stat-card">
+                    <h3>Generation Credits</h3>
+                    <div class="stat-value">8,450</div>
+                    <p class="stat-trend">Premium Tier</p>
+                </div>
+
+                <!-- AI Video Generator Interface -->
+                <div class="card glass main-card">
+                    <div class="card-header">
+                        <h2>AI Video Command</h2>
+                        <span class="badge">V3.1 PRO</span>
+                    </div>
+                    <div class="prompt-input-area">
+                        <textarea id="promptInput" placeholder="Enter your creative scene... e.g., 'A boy walking in a park, then a girl in a room'"></textarea>
+                        <div class="ai-controls">
+                            <div class="control-group">
+                                <label>Creative Depth</label>
+                                <input type="range" min="1" max="100" value="75">
+                            </div>
+                            <div class="control-group">
+                                <label>Frame Density</label>
+                                <select>
+                                    <option>Standard (30 fps)</option>
+                                    <option>High Detail (60 fps)</option>
+                                    <option>Cinematic (24 fps)</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button class="btn-generate" onclick="simulateGeneration()">
+                            <span id="btnText">Execute Neural Generation</span>
+                            <div id="loader" class="loader hidden"></div>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Preview Area -->
+                <div class="card glass preview-card">
+                    <h3>Recent Output</h3>
+                    <div class="video-preview-placeholder">
+                        <i class="fas fa-play-circle"></i>
+                        <p>No active video stream</p>
+                    </div>
+                    <div class="asset-tags">
+                        <span class="tag">#Park</span>
+                        <span class="tag">#Character-A</span>
+                        <span class="tag">#Movement</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
